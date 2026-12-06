@@ -34,7 +34,7 @@ jobs:
       - name: Upload website files
         uses: actions/upload-pages-artifact@v4
         with:
-          path: ./1-palestine-website
+          path: ./palestine.github.io-main/palestine.github.io-main
 
       - name: Deploy to GitHub Pages
         id: deployment
